@@ -20,84 +20,84 @@ import user from '@/pages/user'
 Vue.use(VueRouter)
 
 const router = new VueRouter({
-    routes: [
-      {
-        path: '/',
-        redirect: '/login'
-      },
-      {
-        path: '/login',
-        component: login
-      },
-      {
-        path: '/home',
-        component: home,
-        redirect: '/dashboard',
-        children: [
-          {
-            path: '/dashboard',
-            component: dashboard
-          },
-          {
-            path: '/brand',
-            component: brand
-          },
-          {
-            path: '/categoryList',
-            component: category
-          },
-          {
-            path: '/carousel',
-            component: carousel
-          },
-          {
-            path: '/product',
-            component: productList
-          },
-          {
-            path: '/product/add',
-            component: productAdd
-          },
-          {
-            path: '/product/update',
-            component: productUpdate
-          },
-          {
-            path: '/order',
-            component: orderList
-          },
-          {
-            path: '/order/detail',
-            component: orderInfo
-          },
-          {
-            path: '/issueOrder',
-            component: issueOrder
-          },
-          {
-            path: '/issueOrder/detail',
-            component: issueOrderDetail
-          },
-          {
-            path: '/comment',
-            component: comment
-          },
-          {
-            path: '/user',
-            component: user
-          }
-        ]
-      }
-    ]
-  })
+  routes: [
+    {
+      path: '/',
+      redirect: '/login',
+    },
+    {
+      path: '/login',
+      component: login,
+    },
+    {
+      path: '/home',
+      component: home,
+      redirect: '/dashboard',
+      children: [
+        {
+          path: '/dashboard',
+          component: dashboard,
+        },
+        {
+          path: '/brand',
+          component: brand,
+        },
+        {
+          path: '/categoryList',
+          component: category,
+        },
+        {
+          path: '/carousel',
+          component: carousel,
+        },
+        {
+          path: '/product',
+          component: productList,
+        },
+        {
+          path: '/product/add',
+          component: productAdd,
+        },
+        {
+          path: '/product/update',
+          component: productUpdate,
+        },
+        {
+          path: '/order',
+          component: orderList,
+        },
+        {
+          path: '/order/detail',
+          component: orderInfo,
+        },
+        {
+          path: '/issueOrder',
+          component: issueOrder,
+        },
+        {
+          path: '/issueOrder/detail',
+          component: issueOrderDetail,
+        },
+        {
+          path: '/comment',
+          component: comment,
+        },
+        {
+          path: '/user',
+          component: user,
+        },
+      ],
+    },
+  ],
+})
 
-  router.beforeEach((to, from, next) => {
-    if (to.path === '/login') return next()
-    const token = getToken()
-    if (!token) {
-      return next('/login')
-    }
-    next()
-  })
-  
-  export default router
+router.beforeEach((to, from, next) => {
+  if (to.path === '/login') return next()
+  const token = getToken()
+  if (!token) {
+    return next('/login')
+  }
+  next()
+})
+
+export default router
