@@ -157,6 +157,19 @@ export default {
             },
           ],
         },
+        {
+          id: '7',
+          menuName: '预约管理',
+          icon: 'el-icon-tickets',
+          children: [
+            {
+              id: '7-1',
+              menuName: '预约列表',
+              icon: 'el-icon-document',
+              path: '/nursing/project/list',
+            },
+          ],
+        },
       ],
     }
   },

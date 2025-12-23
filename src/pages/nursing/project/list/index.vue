@@ -30,7 +30,7 @@
               <img style="width: 200px; height: 200px" :src="baseUrl + scope.row.project_image" />
             </template>
           </el-table-column>
-          <el-table-column prop="price" label="项目价格"> </el-table-column>
+          <el-table-column prop="project_price" label="项目价格"> </el-table-column>
           <el-table-column prop="project_way" label="服务方式"> </el-table-column>
           <el-table-column label="操作">
             <template slot-scope="scope">
@@ -87,11 +87,11 @@ export default {
       })
     },
     toAddPage() {
-      this.$router.push('/product/add')
+      this.$router.push('/nursing/project/edit')
     },
     toEditPage(id) {
       this.$router.push({
-        path: '/product/update',
+        path: '/nursing/project/edit',
         query: {
           pId: id,
         },

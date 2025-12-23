@@ -90,6 +90,14 @@ const router = new VueRouter({
           path: '/nursing/category',
           component: () => import('@/pages/nursing/category'),
         },
+        {
+          path: '/nursing/project/list',
+          component: () => import('@/pages/nursing/project/list'),
+        },
+        {
+          path: '/nursing/project/edit',
+          component: () => import('@/pages/nursing/project/edit'),
+        },
       ],
     },
   ],

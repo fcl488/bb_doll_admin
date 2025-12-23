@@ -15,4 +15,18 @@ export default {
       data: dto,
     })
   },
+  infoProject(dto) {
+    return request({
+      url: '/nursing/project/admin/info',
+      method: 'post',
+      data: dto,
+    })
+  },
+  updateProject(dto) {
+    return request({
+      url: '/nursing/project/admin/update',
+      method: 'post',
+      data: dto,
+    })
+  },
 }
