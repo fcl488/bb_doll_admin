@@ -72,6 +72,12 @@ export default {
               icon: 'el-icon-s-grid',
               path: '/brand',
             },
+            {
+              id: '1-3',
+              menuName: '预约分类',
+              icon: 'el-icon-s-grid',
+              path: '/nursing/category',
+            },
           ],
         },
         {
@@ -156,7 +162,7 @@ export default {
   },
   methods: {
     getUserInfo() {
-      adminApi.getInfo().then((res) => {
+      adminApi.getInfo().then(res => {
         this.avatar = this.baseUrl + res.data.avatar
       })
     },
@@ -176,7 +182,7 @@ export default {
   },
   created() {
     this.getUserInfo()
-  }
+  },
 }
 </script>
 
