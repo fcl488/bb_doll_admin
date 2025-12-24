@@ -164,7 +164,7 @@ export default {
           children: [
             {
               id: '7-1',
-              menuName: '预约列表',
+              menuName: '预约项目',
               icon: 'el-icon-document',
               path: '/nursing/project/list',
             },

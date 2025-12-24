@@ -29,4 +29,11 @@ export default {
       data: dto,
     })
   },
+  removeProject(dto) {
+    return request({
+      url: '/nursing/project/admin/remove',
+      method: 'post',
+      data: dto,
+    })
+  },
 }

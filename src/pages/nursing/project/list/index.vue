@@ -110,7 +110,7 @@ export default {
         type: 'warning',
       })
         .then(() => {
-          projectApi.delete(id).then((res) => {
+          projectApi.removeProject({ id }).then((res) => {
             this.$message.success(res.message)
             this.queryProductList()
           })

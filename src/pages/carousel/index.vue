@@ -36,6 +36,11 @@
               </el-switch>
             </template>
           </el-table-column>
+          <el-table-column label="轮播图位置">
+            <template slot-scope="scope">
+              <span>{{ scope.row.env_tag === 1 ? '商品平台' : '预约平台' }}</span>
+            </template>
+          </el-table-column>
           <el-table-column label="操作">
             <template slot-scope="scope">
               <el-button type="primary" icon="el-icon-edit" @click="showUpdateDialog(scope.row.id)">编辑</el-button>
@@ -76,6 +81,12 @@
             <i v-else class="el-icon-plus avatar-uploader-icon"></i>
           </el-upload>
         </el-form-item>
+        <el-form-item label="轮播图位置">
+          <el-radio-group v-model="bannerInfoFrom.envTag">
+            <el-radio label="1">商品平台</el-radio>
+            <el-radio label="2">预约平台</el-radio>
+          </el-radio-group>
+        </el-form-item>
         <el-form-item v-if="bannerInfoFrom.bannerStatus || bannerInfoFrom.bannerStatus >= 0" label="轮播图状态">
           <el-switch v-model="bannerInfoFrom.bannerStatus" active-color="#13ce66" inactive-color="#ff4949" :active-value="1" :inactive-value="0">
           </el-switch>
@@ -108,6 +119,7 @@ export default {
         bannerName: '',
         bannerUrl: '',
         bannerStatus: 1,
+        envTag: 1,
       },
       rules: {
         bannerName: [{ required: true, message: '请输入轮播图名称', trigger: 'blur' }],
@@ -148,6 +160,7 @@ export default {
         this.bannerInfoFrom.bannerStatus = res.data.public_status
         this.bannerInfoFrom.id = res.data.id
         this.imageUrl = this.baseUrl + res.data.carousel_image
+        this.bannerInfoFrom.envTag = res.data.env_tag
       })
     },
     removeBanner(id) {
