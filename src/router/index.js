@@ -98,6 +98,10 @@ const router = new VueRouter({
           path: '/nursing/project/edit',
           component: () => import('@/pages/nursing/project/edit'),
         },
+        {
+          path: '/nursing/medic',
+          component: () => import('@/pages/nursing/medic'),
+        },
       ],
     },
   ],

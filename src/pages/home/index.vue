@@ -91,6 +91,12 @@ export default {
               icon: 'el-icon-user',
               path: '/user',
             },
+            {
+              id: '2-2',
+              menuName: '医护列表',
+              icon: 'el-icon-user',
+              path: '/nursing/medic',
+            },
           ],
         },
         {
