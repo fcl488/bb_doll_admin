@@ -4,7 +4,7 @@
       <el-header>
         <div class="header">
           <div class="logo">
-            <h1 style="cursor: pointer" @click="toDashboardPage">啵啵玩偶</h1>
+            <h1 style="cursor: pointer" @click="toDashboardPage">安护达</h1>
           </div>
           <div class="right">
             <el-dropdown>
@@ -174,6 +174,12 @@ export default {
               icon: 'el-icon-document',
               path: '/nursing/project/list',
             },
+            {
+              id: '7-2',
+              menuName: '预约订单',
+              icon: 'el-icon-document',
+              path: '/nursing/order/list',
+            },
           ],
         },
       ],
@@ -207,7 +213,7 @@ export default {
 
 <style lang="less" scoped>
 .container {
-  height: 100%;
+  // height: 100%;
 
   .main {
     height: 100%;
@@ -253,8 +259,13 @@ export default {
   }
 }
 
+.el-main{
+  height: calc(100vh - 60px);
+  overflow: auto;
+}
+
 .main-area {
-  height: 100%;
   background-color: rgb(233, 233, 233);
+
 }
 </style>

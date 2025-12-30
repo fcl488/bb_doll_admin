@@ -102,6 +102,10 @@ const router = new VueRouter({
           path: '/nursing/medic',
           component: () => import('@/pages/nursing/medic'),
         },
+        {
+          path: '/nursing/order/list',
+          component: () => import('@/pages/nursing/order/list'),
+        },
       ],
     },
   ],
