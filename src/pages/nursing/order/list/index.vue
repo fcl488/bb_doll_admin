@@ -85,7 +85,6 @@
 
 <script>
 import nursingOrderApi from '@/api/nursing/order'
-import fileUpload from '@/api/fileUpload'
 export default {
   data() {
     return {
@@ -140,7 +139,7 @@ export default {
     },
     toDetailPage(id) {
       this.$router.push({
-        path: 'order/detail',
+        path: '/nursing/order/info',
         query: {
           id: id,
         },

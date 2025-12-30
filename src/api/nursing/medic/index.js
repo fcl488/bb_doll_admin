@@ -43,4 +43,11 @@ export default {
       data: dto,
     })
   },
+  allqueryMedic(dto) {
+    return request({
+      url: '/nursing/medic/admin/all/query',
+      method: 'post',
+      data: dto,
+    })
+  },
 }

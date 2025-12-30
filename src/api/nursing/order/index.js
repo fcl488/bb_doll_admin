@@ -50,4 +50,11 @@ export default {
       data: dto,
     })
   },
+  setServiceTime(dto) {
+    return request({
+      url: '/nursing/order/admin/set/service/time',
+      method: 'post',
+      data: dto,
+    })
+  },
 }
