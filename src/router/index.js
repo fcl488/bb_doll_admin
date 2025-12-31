@@ -110,6 +110,10 @@ const router = new VueRouter({
           path: '/nursing/order/info',
           component: () => import('@/pages/nursing/order/info'),
         },
+        {
+          path: '/nursing/comment',
+          component: () => import('@/pages/nursing/comment'),
+        },
       ],
     },
   ],

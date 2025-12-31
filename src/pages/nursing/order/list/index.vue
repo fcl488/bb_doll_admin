@@ -36,9 +36,9 @@
           <el-table-column type="index" label="编号" width="50"> </el-table-column>
           <el-table-column prop="order_sn" label="预约编号" width="200"> </el-table-column>
           <el-table-column prop="total_amount" label="预约总价" width="150"> </el-table-column>
-          <el-table-column prop="user_login_name" label="预约账号" width="200"> </el-table-column>
+          <el-table-column prop="user_login_name" label="预约账号" width="150"> </el-table-column>
           <!-- <el-table-column prop="phone" label="联系人电话" width="200"> </el-table-column> -->
-          <el-table-column label="订单状态" width="200">
+          <el-table-column label="订单状态" width="150">
             <template slot-scope="scope">
               <span v-if="scope.row.status === 0">待付款</span>
               <span v-if="scope.row.status === 1">预约中</span>
@@ -51,6 +51,7 @@
           </el-table-column>
           <el-table-column prop="booking_time" label="预约时间" width="200"> </el-table-column>
           <el-table-column prop="service_time" label="服务时间" width="200"> </el-table-column>
+          <el-table-column prop="create_time" label="下单时间" width="200"> </el-table-column>
           <el-table-column label="操作">
             <template slot-scope="scope">
               <el-button type="primary" @click="toDetailPage(scope.row.id)">查看详情</el-button>

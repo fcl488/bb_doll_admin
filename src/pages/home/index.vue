@@ -157,9 +157,15 @@ export default {
           children: [
             {
               id: '6-1',
-              menuName: '评论列表',
+              menuName: '商品列表',
               icon: 'el-icon-document',
               path: '/comment',
+            },
+            {
+              id: '6-2',
+              menuName: '项目列表',
+              icon: 'el-icon-document',
+              path: '/nursing/comment',
             },
           ],
         },
