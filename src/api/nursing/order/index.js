@@ -57,4 +57,17 @@ export default {
       data: dto,
     })
   },
+  baseStatistics() {
+    return request({
+      url: '/nursing/order/admin/baseStatistics',
+      method: 'post',
+    })
+  },
+  monthStatistics(dto) {
+    return request({
+      url: '/nursing/order/admin/month/statistics',
+      method: 'post',
+      data: dto,
+    })
+  },
 }

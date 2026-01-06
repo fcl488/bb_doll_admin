@@ -83,8 +83,8 @@
         </el-form-item>
         <el-form-item label="轮播图位置">
           <el-radio-group v-model="bannerInfoFrom.envTag">
-            <el-radio label="1">商品平台</el-radio>
-            <el-radio label="2">预约平台</el-radio>
+            <el-radio :label="1">商品平台</el-radio>
+            <el-radio :label="2">预约平台</el-radio>
           </el-radio-group>
         </el-form-item>
         <el-form-item v-if="bannerInfoFrom.bannerStatus || bannerInfoFrom.bannerStatus >= 0" label="轮播图状态">
