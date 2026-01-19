@@ -79,7 +79,7 @@
     background-color: #2b4b6b;
     display: flex;
     justify-content: center;
-    background: url('../../assets/image/bg.png');
+    background: url('../../assets/image/bg.jpg');
     background-size: cover;
     // align-items: center;
     h2 {
